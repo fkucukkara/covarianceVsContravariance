@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/CovarianceVsContravariance
+/Contravariance/bin/Debug/net9.0
+/Contravariance/obj
+/Covariance/bin/Debug/net9.0
+/Covariance/obj
